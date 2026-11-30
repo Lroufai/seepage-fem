@@ -1,5 +1,7 @@
 # seepage-fem
 
+[![tests](https://github.com/Lroufai/seepage-fem/actions/workflows/tests.yml/badge.svg)](https://github.com/Lroufai/seepage-fem/actions/workflows/tests.yml) ![Python 3.12+](https://img.shields.io/badge/python-3.12%2B-blue) [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+
 **Finite element modelling of groundwater flow under river dikes and around well screens, from a verified 1D column to 2D sections, as a first step towards backward erosion piping and sand production.**
 
 Backward erosion piping starts where seepage under a dike converges at the landward toe: the excess head in the sand aquifer first lifts or cracks the clay blanket (uplift), the exit gradient then mobilises sand (heave), and a pipe grows backwards under the dike. Every one of these stages depends on the head field under the dike, and on how laboratory-scale soil properties carry over to the field.
@@ -92,6 +94,7 @@ python 01_column_homogeneous.py
 python 02_column_blanket_uplift.py
 python 03_dike_section_2d.py
 python 04_well_screen_radial.py
+python -m pytest -q tests          # the verification checks as automated tests, a few seconds
 ```
 
 Each script prints its checks to the terminal and writes its figures to `figures/`. Total run time is about ten seconds.

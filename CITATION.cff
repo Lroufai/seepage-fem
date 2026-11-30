@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "seepage-fem: finite element modelling of groundwater flow under river dikes and around well screens"
+type: software
+authors:
+  - family-names: "INTCHI ROUFAI"
+    given-names: "Abdoul Latif"
+repository-code: "https://github.com/Lroufai/seepage-fem"
+license: MIT
+keywords:
+  - groundwater
+  - finite element method
+  - seepage
+  - dikes
+  - backward erosion piping
